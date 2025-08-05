@@ -1,3 +1,7 @@
-This is our first activity in OOP.
-
-First project show "Hello OOP".
+Setup & Run (Web)
+flutter config --enable - web
+flutter run -d chrome
+Brabch & Commit
+- git checkout feature/home-screen
+- git commit -m "feat: add Hello, OOP! home screen"
+- git push
